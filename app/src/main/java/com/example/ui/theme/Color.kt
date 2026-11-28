@@ -1,0 +1,37 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// ColorOS 17 Dark (Signature AMOLED Pitch Black + Elevated Graphite + Electric Blue)
+val ColorOsBlue = Color(0xFF1677FF)
+val ColorOsBlueBright = Color(0xFF2B88FF)
+val ColorOsBlueContainerDark = Color(0xFF0E294D)
+val ColorOsOnBlueContainerDark = Color(0xFF8CC2FF)
+
+val ColorOsPitchBlack = Color(0xFF000000)
+val ColorOsCardDark = Color(0xFF141416)
+val ColorOsCardElevatedDark = Color(0xFF1C1C1F)
+val ColorOsControlDark = Color(0xFF26262A)
+val ColorOsSwitchTrackOffDark = Color(0xFF3A3A3D)
+val ColorOsDividerDark = Color(0xFF232326)
+val ColorOsTextPrimaryDark = Color(0xFFF4F4F6)
+val ColorOsTextSecondaryDark = Color(0xFF8E8E93)
+val ColorOsTextMutedDark = Color(0xFF6C6C72)
+val ColorOsErrorDark = Color(0xFFFF5A5F)
+val ColorOsErrorContainerDark = Color(0xFF3B1215)
+val ColorOsGreen = Color(0xFF30D158)
+
+// ColorOS 17 Light (Cool Mist Canvas + Crisp White Grouped Cards + Electric Blue)
+val ColorOsBgLight = Color(0xFFEFF1F5)
+val ColorOsCardLight = Color(0xFFFFFFFF)
+val ColorOsCardElevatedLight = Color(0xFFF0F2F5)
+val ColorOsControlLight = Color(0xFFE7E9EE)
+val ColorOsSwitchTrackOffLight = Color(0xFFD2D5DC)
+val ColorOsDividerLight = Color(0xFFECEEF2)
+val ColorOsTextPrimaryLight = Color(0xFF111318)
+val ColorOsTextSecondaryLight = Color(0xFF6E7380)
+val ColorOsTextMutedLight = Color(0xFF9398A5)
+val ColorOsBlueContainerLight = Color(0xFFE3F0FF)
+val ColorOsOnBlueContainerLight = Color(0xFF0B4DB5)
+val ColorOsErrorLight = Color(0xFFE53935)
+val ColorOsErrorContainerLight = Color(0xFFFFEBEE)
